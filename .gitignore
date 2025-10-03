@@ -1,0 +1,10 @@
+# 1. Ignore Python cache files
+_pycsche_/
+*.pyc
+
+# 2. Ignore virtual enironment 
+venv/
+
+# 3. Ignore os junk files 
+.DS_store
+Thumbs.db
